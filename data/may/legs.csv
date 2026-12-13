@@ -1,0 +1,7 @@
+source,desk,loan,hedge,cost
+F02,East,6000,500,2500
+F02,West,3500,0,1500
+G02,East,5100,500,2500
+G02,West,4200,0,1500
+CM,East,4500,500,2500
+CM,West,5000,0,1500

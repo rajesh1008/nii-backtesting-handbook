@@ -1,0 +1,5 @@
+version,kind,approved,available,income,raw,activity,branch,group
+W1,first,2028-10-02T09:00Z,2028-10-02T09:15Z,94,74,138,62,67
+W2,revised,2028-10-03T10:00Z,2028-10-03T10:20Z,97,77,141,65,70
+W3,certified,2028-10-04T11:00Z,2028-10-04T11:05Z,96,76,140,64,69
+W4,restated,2028-10-09T08:00Z,2028-10-09T09:00Z,95,75,139,63,68

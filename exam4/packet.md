@@ -1,0 +1,5 @@
+## Examination 4 · Disputed performance outcome (Chapters 16–20) {#exam-four}
+
+**Prerequisites:** Chapters 16–20. **Time estimate:** 90 minutes. **Scenario:** Two candidate NII models (`C` and `V`) are evaluated across three overlapping quarters (`h=1` and `h=3`) under two interacting drivers (a rate-regime jump and an unequal-horizon dropout where Model `Y` omits its four `h=3` rows). On validation, Candidate `A` beats `B` (`MAE 2` vs `4`), then reverses on the untouched confirmation holdout (`MAE 6` vs `3`). Meanwhile, the CFO favours Model `C` (low bias, errors `[+1, +1, -4]`) while the Validator favours Model `V` (`[+4, +4, -1]`).
+
+**Required outputs:** (1) Compute exact MAE, RMSE, and training-only MASE; explain why MAPE fails on zero/near-zero NII. (2) Derive the exact asymmetric shortfall switch weight (`w = 2`) separating CFO and Validator preferences. (3) Reconcile naive unpaired pooling against strict paired horizon cohorts (`horizon17.py`). (4) Compare naive i.i.d. SE against Newey-West HAC and circular block bootstrap SE (`inference19.py`) and defend a hold or promotion decision on the confirmation reversal (`comparison20.py`).

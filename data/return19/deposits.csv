@@ -1,0 +1,5 @@
+version,product,millions,cost_bp,asset_bp
+plan,Everyday,80,0,500
+plan,Reserve,20,400,500
+close,Everyday,60,0,520
+close,Reserve,40,400,520

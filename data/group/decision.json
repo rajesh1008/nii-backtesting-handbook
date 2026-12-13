@@ -1,0 +1,6 @@
+{
+ "base":{"forecast":"G7","calendar":"C1","cut":"14:00","issues":["A28","B25"],"target":"2026-10","unit":"GBP000","income":7000,"cost":3000},
+ "event":{"id":"O7","field":"cost","delta":180,"evidence":"T4","received":"13:52","proposer":"Treasurer Lin","proposed":"14:02","authoriser":"Controller Dev","authorised":"14:07","applied":"14:09"},
+ "signature":{"chair":"Chair Noor","signed":"14:10","forecast":"G7","events":["O7"],"income":7000,"cost":3180},
+ "actual":{"id":"X7","target":"2026-10","unit":"GBP000","income":6900,"cost":3000,"certified":"2026-11-04T12:00Z"}
+}

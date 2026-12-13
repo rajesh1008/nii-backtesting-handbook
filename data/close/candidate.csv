@@ -1,0 +1,8 @@
+source,obligation,journal,desk,signed_amount
+Loan,V10,J10,East,2200
+Loan,V11,J11,East,2300
+Loan,V17,J17,West,1200
+Loan,V21,J21,West,1900
+Hedge,H30,J30,East,500
+Funding,D32,J32,East,-600
+Funding,D33,J33,West,-1500

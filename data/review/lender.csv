@@ -1,0 +1,9 @@
+id,claim,period,kind,signed_thousands
+L1,N1,2026-09,loan,1600
+L2,N2,2026-09,loan,800
+L3,N3,2026-09,loan,300
+L4,F4,2026-09,fixed_cost,-1100
+L5,F5,2026-09,accrued_cost,-200
+L6,S6,2026-09,service,150
+L7,N1,2026-09,principal,5000
+L8,N3,2026-10,collection,300

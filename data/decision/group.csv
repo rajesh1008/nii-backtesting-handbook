@@ -1,0 +1,9 @@
+id,unit,time,kind,parent,owner,income,cost,control
+NP,North,2026-04-03T08:00Z,preliminary,-,North,3700,1300,2400
+SP,South,2026-04-03T09:00Z,preliminary,-,South,2200,800,1400
+NC,North,2026-04-04T08:00Z,certified,NP,North,3700,1300,2400
+SC,South,2026-04-04T09:00Z,certified,SP,South,2280,800,1480
+SR,South,2026-05-06T10:00Z,restated,SC,South,2400,800,1600
+W,South,2026-05-06T10:20Z,STOP,SR,Group,,,
+SX,South,2026-05-06T10:24Z,LOCAL,SR,South,2420,800,1620
+SY,South,2026-05-06T10:30Z,REPLACE,W,Group,2380,800,1580

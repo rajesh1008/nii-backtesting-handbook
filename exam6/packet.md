@@ -1,0 +1,8 @@
+## Examination 6 · Capstone validation defence (Chapters 26–30) {#exam-six}
+
+**Prerequisites:** All 30 chapters. **Time estimate:** 120 minutes. **Scenario:** You are defending the immutable 12-origin multi-horizon validation dossier (`capstone30.py`, origins `2031-01` through `2031-12`, horizons `h=1, 3, 6`) for an unfamiliar regional institution whose charter shifts halfway through the defence (introducing a `£90,000` acquired portfolio per `perimeter27.py`, a benign-looking zero-net segment offset per `benign26.py`, and only 2 near-floor rate observations per `regime28.py`). Origin 7 contains a verified `+£45,000` post-lock business intervention; Origin 10 has a `+£12,000` actuals restatement.
+
+**Required three-role sequence:**
+1. **Analyst (on paper):** Reconstruct immutable first-release MAEs (`h=1: £11,750`, `h=3: £19,750`, `h=6: £27,750`), separate restated (`£10,750`) and ex-intervention diagnostic (`£26,000/3 ≈ £8,666.67`) views, and restore hidden segment breaks (`L1 = £80,000` at net `£0`) and like-for-like perimeter (`−£60,000` vs reported `+£30,000`).
+2. **Engineer (in trace):** Verify immutable original score preservation across lookback remediation (`lookback29.py`: data `+£40k`, model `+£30k`, interaction `+£5k`), enforce origin-causal regime classification without lookahead, and demonstrate prospective monitoring triggers.
+3. **Reviewer (challenging sign-off):** Answer all four discomfort questions: (a) exact falsifiable observation reversing conditional approval; (b) least reliable estimate (`n=2` near-floor regime and `4` post-shift origins); (c) what changes if the institution shrinks tenfold; (d) which component remains unsafe to automate. Plus a 1-page beginner teaching note.

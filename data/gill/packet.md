@@ -1,0 +1,13 @@
+# Gill • the first envelope
+
+Independent task. Allow 45 minutes on paper and another 30 to implement the comparison. Use this envelope, its seven journal rows, a calendar and a local programming language. Submit before opening the change. No other exercises are needed. All amounts are signed thousands of pounds in the journal. All clocks UTC. The firm and records are invented.
+
+Gill Finance, one entity, one register. Plan GP frozen 29 May 2028 at 12:00 for June. Expected income under Equipment 50 and Revolving 10. Funding cost 25 under Deposits. No other planned interest. First certified June release GC delivered 3 July at 10:00. Review 3 July at noon. Delivery control seven rows signed 34, absolute activity 102. Independent customer notices show June loan interest of 56 after adjustments and deposit interest due of 25.
+
+The controller includes external loan interest with corrections and deposit expense, excludes service fees and internal entries and requires both internal legs to agree on reference and cancel. Refer a bank earnings miss of four or more in magnitude. Require full product coverage on the authorised origin list to sign the product comparison. Retain lines with no product and report what can be compared. Only the steward can release instructions. Only the controller can accept a new certificate.
+
+Lines G1 and G2 concern one equipment facility with a servicing transfer effective opening 21 June from account 07 to 70. Register M joins them, allocating 30 and 16 to the successive earning intervals. G3 corrects G1 for June under controller authority. It was posted on 28 June after 07 closed. G4 is confirmed loan interest on account 08, with source description R. R is used for both renewals and revolving facilities. G5 is cost on deposit 09. G6 and G7 carry allocation I. The service fee of 3 is included in the journal as part of the composite source line G2 whose signed amount is 19. The attachment separates interest 16 and fee 3. No other mixed postings.
+
+The complete planning instructions received 25 May at 09:00 cover June. Map the facility in register M to Equipment wherever serviced and follow the original interest for corrections. Map 09 to Deposits. No assignment for 08. The transfer register is available at close to identify the facility. No assertion that the transfer was predicted. Do not assume a product from a similar code. Compare the origin definitions with any later evidence separately.
+
+Reconstruct the ledger by component, the full earnings error and what remains unassigned. Challenge a colleague who dropped closed accounts. Give a reproducible query or program, a failed variant, a correction request and the strongest conclusion the controller can sign.

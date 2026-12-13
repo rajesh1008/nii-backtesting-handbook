@@ -1,0 +1,3 @@
+{"issue":"2028-03-28T12:00Z","used":"P","product":"Domestic Savings","period":"2028Q2","cards":[
+{"id":"P","product":"Domestic Savings","period":"2028Q2","role":"forecast","input":"2028-03-18T12:00Z","made":"2028-03-20T10:00Z","approved":"2028-03-25T12:00Z","received":"2028-03-26T12:00Z","tenths":[6,0,0]},
+{"id":"R","product":"Domestic Savings","period":"2028Q2","role":"review","input":"2028-07-04T12:00Z","made":"2028-07-05T10:00Z","approved":"2028-07-06T12:00Z","received":"2028-07-06T15:00Z","tenths":[6]}]}

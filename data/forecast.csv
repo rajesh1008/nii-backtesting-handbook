@@ -1,0 +1,2 @@
+forecast_id,origin_at,target_start,target_end,horizon,cohort_id,model,assumptions,mapping_version,income,expense
+F01,2026-03-30T12:00Z,2026-04-01,2026-05-01,1,D-ALL,Q1,A1,M1,10000,4000

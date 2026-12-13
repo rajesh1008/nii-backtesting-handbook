@@ -1,0 +1,9 @@
+line,account,facility,role,amount,link
+P1,W,L7,income,12,T7
+P2,E,L7,income,8,T7
+P3,K,K,income,2,original
+P4,K,K,income,-1,P3
+P5,S,S,cost,-6,deposit
+P6,W,INT,internal,3,I6
+P7,E,INT,internal,-3,I6
+P8,F,F,fee,2,fee

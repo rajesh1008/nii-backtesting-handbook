@@ -1,0 +1,14 @@
+{
+  "Q1": {
+    "read_at": "2026-08-28T11:51Z",
+    "length": 58,
+    "sha256": "c94662e616fd5e263a036ca047e5f834ebfef64cce84740adc034f4ed372f30a",
+    "result": 1900
+  },
+  "F01": {
+    "read_at": "2026-03-30T11:46Z",
+    "length": 164,
+    "sha256": "969130ee9e4e2229ac831632f8730840457d672ec08dd7b947d7ada86c932f61",
+    "result": 6000
+  }
+}

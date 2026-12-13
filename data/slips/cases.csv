@@ -1,0 +1,8 @@
+case,earned,cost,basis
+C,9000,3000,magnitude
+ledger,9000,-3000,contribution
+reinforce,9000,5000,magnitude
+quiet,10500,4500,magnitude
+opposite,11000,5000,magnitude
+exact,10000,4000,magnitude
+edge,10999,4999,magnitude

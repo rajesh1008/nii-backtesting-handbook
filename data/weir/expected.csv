@@ -1,0 +1,6 @@
+entry,office,party,role,link,amount
+A,Branch,Treasury,allocation,K5,-5
+B,Treasury,Branch,allocation,K5,5
+D,Branch,Saver,deposit,-,-27
+F,Branch,Borrower,service,-,7
+L,Branch,Borrower,loan,-,96

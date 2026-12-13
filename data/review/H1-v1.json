@@ -1,0 +1,130 @@
+{
+  "case": "D-ALL/2026-05/F02/CM/Q5",
+  "version": 1,
+  "destination": "independent-review",
+  "prior": null,
+  "prepared_by": "clerk",
+  "authority": "H1",
+  "controller_stamp": "fictional FC-1",
+  "available": "2026-06-04T11:30Z",
+  "unit": "GBP thousands",
+  "period": [
+    "2026-05-01",
+    "2026-06-01"
+  ],
+  "rules": [
+    "S1",
+    "M2",
+    "Q5",
+    "E2"
+  ],
+  "entries": [
+    {
+      "source": "Funding",
+      "obligation": "D33",
+      "journal": "J33",
+      "desk": "West",
+      "signed_amount": "-1500"
+    },
+    {
+      "source": "Funding",
+      "obligation": "D32",
+      "journal": "J32",
+      "desk": "East",
+      "signed_amount": "-600"
+    },
+    {
+      "source": "Funding",
+      "obligation": "D31",
+      "journal": "J31",
+      "desk": "East",
+      "signed_amount": "-1900"
+    },
+    {
+      "source": "Hedge",
+      "obligation": "H30",
+      "journal": "J30",
+      "desk": "East",
+      "signed_amount": "500"
+    },
+    {
+      "source": "Loan",
+      "obligation": "V22",
+      "journal": "J22",
+      "desk": "West",
+      "signed_amount": "1900"
+    },
+    {
+      "source": "Loan",
+      "obligation": "V21",
+      "journal": "J21",
+      "desk": "West",
+      "signed_amount": "1900"
+    },
+    {
+      "source": "Loan",
+      "obligation": "V17",
+      "journal": "J17",
+      "desk": "West",
+      "signed_amount": "1200"
+    },
+    {
+      "source": "Loan",
+      "obligation": "V11",
+      "journal": "J11",
+      "desk": "East",
+      "signed_amount": "2300"
+    },
+    {
+      "source": "Loan",
+      "obligation": "V10",
+      "journal": "J10",
+      "desk": "East",
+      "signed_amount": "2200"
+    }
+  ],
+  "earnings": 10000,
+  "cost": 4000,
+  "net": 6000,
+  "plan": 6000,
+  "comparison": {
+    "desk_errors": {
+      "East": -1500,
+      "West": 1500
+    },
+    "absolute_sum": 3000,
+    "desk_count": 2,
+    "mean_absolute_desk_error": "1500",
+    "bank_error": 0,
+    "bank_count": 1,
+    "absolute_bank_error": 0
+  },
+  "open_referrals": [
+    "East",
+    "West"
+  ],
+  "evidence": [
+    "CM",
+    "F02",
+    "J17",
+    "T9",
+    "J21",
+    "J22",
+    "R21",
+    "R22"
+  ],
+  "settlements": {
+    "may_income": 3800,
+    "june_income": 0,
+    "may_collected": 1900,
+    "june_collected": 1900,
+    "may_due": 1900,
+    "unmatched_at_cut": 0,
+    "schedule_due_may": 1900,
+    "may_gap": 0,
+    "cumulative_gap": 0
+  },
+  "review": "pending",
+  "approval": "none",
+  "request": "Obtain dated balances and rates for both desks."
+}

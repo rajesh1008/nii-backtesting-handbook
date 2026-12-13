@@ -1,0 +1,5 @@
+series,start,end,value,ref
+principal_pence,2028-02-01,2028-02-15,3650000000,B1
+principal_pence,2028-02-15,2028-03-01,1825000000,B2
+rate_bp,2028-02-01,2028-02-16,360,R1
+rate_bp,2028-02-16,2028-03-01,720,R2

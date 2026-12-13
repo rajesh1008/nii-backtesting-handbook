@@ -1,0 +1,9 @@
+id,kind,scope,ccy,period,state,released,received,value
+M0,mark,LN,GBP,2026-06-26,approved,08:20,08:22,420
+M1,mark,LN,GBP,2026-06-29,approved,11:10,11:12,400
+M2,mark,LN,GBP,2026-06-29,approved,11:28,11:31,430
+X,mark,LN,EUR,2026-06-29,approved,11:29,11:30,460
+V1,plan,Lantern-R,GBP,2026-07,approved,09:00,09:04,20000
+V2,plan,Lantern-R,GBP,2026-07,approved,11:30,11:27,30000
+V3,plan,Lantern-R,GBP,2026-07,draft,11:29,11:30,50000
+S,cost,Lantern,GBP,2026-07,approved,11:20,11:26,50

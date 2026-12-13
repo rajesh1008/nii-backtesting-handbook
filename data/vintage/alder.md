@@ -1,0 +1,3 @@
+# Alder approval exhibits • 28 August 2028 UTC
+
+Combined September external net interest, thousands, no internal business. Rates in sterling per dollar. Treasurer approves A at 11:00 on 10:45 input cut using W1 E1. Treasurer approves B at 15:00 on 14:45 cut using W2 E2. Both use 4/5. Each minute inclusive after processing. The two named sets are part of the authority. Local signatories cannot substitute other versions. Independent notices 76 sterling and 55 dollars for September certified at 09:00 and 12:00 on 3 October respectively. Both usable on delivery. Review at 13:00, fixed translation. Changed trial with close translation 41/50. Separate trial E2 one minute late. In the latter, a fresh group authority would be needed to use E1 instead. All invented.

@@ -1,0 +1,5 @@
+ticket,side,version,known_utc,gbp,bp,days,basis,control_pence
+L,receipt,F,2026-12-30T12:00Z,100,400,365,365,400
+L,receipt,C,2028-01-05T10:00Z,110,500,365,365,550
+D,cost,F,2026-12-30T12:00Z,100,200,365,365,200
+D,cost,C,2028-01-05T10:00Z,140,250,365,365,350

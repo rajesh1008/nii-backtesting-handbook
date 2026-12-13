@@ -1,0 +1,10 @@
+# D • evidence packet for the analyst
+
+All records are invented. Evidence times use UTC. Assume the role endorsements below are authentic for the paper exercise.
+
+* F01 • treasury planning lead, 30 March 2026 at 12:00. Approved one-month April forecast for D / ALL, GBP thousands. Interest earned including eligible hedge 10,000. Funding cost 4,000. Model Q1 with assumptions A1. No revisions approved.
+* P1 • finance controller, 15 March at 09:00, effective 1 April. Use the first certified release for the historical score. Keep the first preliminary for the flash review and the latest available certified or restated version for hindsight. Use April accounting entries even when posted in May. Require both external loan interest and funding. Store income and cost separately. Refer either miss of at least £1m in magnitude to Treasury for investigation, irrespective of total. Only the independent reviewer can recommend closure to the committee. No automatic substitution of forecasts or diagnoses.
+* M1 • controller's annex to P1. Include L loan interest and H designated accrual on the matched hedge in income. Treat D deposit and A deposit accrual as funding expense. Exclude F service fee, T trading carry and both internal allocations X and Y. Require both internal legs and zero combined effect. See mapping.csv for its effective and known dates.
+* N7 • desk analyst, 5 May 09:00. “The trading summary leaves derivatives out. Please strip H from the April performance page as well.” No controller endorsement.
+* J8 • deposit controller, 6 May 08:00. £200k of April deposit interest falls due in May. Manual April charge approved. Full C snapshot includes it. June review R corrects the hedge from £400k to £300k, keeping the same designation. Receipt dates and exact control totals appear in releases.csv.
+* B1 • treasury planning diary. No signed detail of the forecast split within interest income, borrower notices, pricing curves or customer movement schedules supplied. Request the approved assumptions archive, event register and contract-level bridge before selecting a driver.

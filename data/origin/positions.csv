@@ -1,0 +1,5 @@
+id,kind,balance,rate_bp,fixed_income,approved,received
+L,booked,1800000,125,.,2026-03-30T11:18Z,2026-03-30T11:20Z
+B,planned,120000,600,.,2026-03-30T11:42Z,2026-03-30T11:44Z
+H,hedge,.,.,400,2026-03-30T10:30Z,2026-03-30T10:31Z
+F,funding,1600000,300,.,2026-03-30T10:41Z,2026-03-30T10:42Z

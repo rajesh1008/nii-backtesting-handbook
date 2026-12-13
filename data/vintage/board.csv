@@ -1,0 +1,4 @@
+ref,origin,target,horizon,equipment,revolving,deposit,model,assumption,purpose,parent
+GA,2028-04-27T12:00Z,2028-06,2,43,9,25,L1,A4,original,-
+GP,2028-05-29T12:00Z,2028-06,1,50,10,25,L1,A5,original,-
+GP2,2028-05-30T12:00Z,2028-06,1,49,10,25,L1,A5b,update,GP

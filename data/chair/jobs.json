@@ -1,0 +1,10 @@
+{
+ "inventory":{"full":"2026-03-27T10:00Z","short":"2026-03-27T10:00Z"},
+ "source":{"id":"S27","available":"2026-03-27T09:00Z","routine":3600,"accrual":200},
+ "approval":{"time":"2026-03-30T12:00Z","cost":4000,"target":"2026-04"},
+ "retrieved":"2026-05-07T09:00Z",
+ "receipts":{
+ "full":{"job":"J30","time":"2026-03-30T11:00Z","source":"S27","selector":"full","read":3800,"allowance":200,"submitted":4000},
+ "short":{"job":"J30","time":"2026-03-30T11:00Z","source":"S27","selector":"short","read":3600,"allowance":400,"submitted":4000},
+ "lost":null}
+}

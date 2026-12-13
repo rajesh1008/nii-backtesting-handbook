@@ -1,0 +1,6 @@
+version,entity,segment,month,ccy,item,state,approved,received,replaces,principal,bp
+A0,D,ALL,2026-04,GBP,B,approved,09:00,09:05,-,100000,600
+A1,D,ALL,2026-04,GBP,B,approved,11:42,11:44,A0,120000,600
+A2,D,ALL,2026-04,GBP,B,approved,11:43,11:47,A1,180000,600
+A3,D,ALL,2026-04,GBP,B,draft,-,11:45,A1,210000,600
+F1,E,ALL,2026-04,GBP,B,approved,11:40,11:45,-,250000,600

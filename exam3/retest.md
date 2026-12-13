@@ -1,0 +1,3 @@
+## Examination 3 · Changed boundary and retest {#exam3-retest}
+
+**Examiner boundary shift:** Move the paydown from day 15 to **day 22** (21 days at £100 million, 8 days at £80 million) and change the stepped tariff to **excess-only** (only principal above £100 million earns 500 bp; wait — here £100m hits the threshold with zero excess, OR lower the threshold to **£90 million** so the first £90m always earns 400 bp and only the £10m excess earns 500 bp for 21 days!). For the residual, supply `principal_gap_m = -3`, `floating_rate_gap_bp = -15`, and `fixed_cohort_gap_gbp = -5000`. Recompute the exact accrual, proxy error, and residual disposition.

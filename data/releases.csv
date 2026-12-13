@@ -1,0 +1,4 @@
+actual_release,cohort_id,target_start,target_end,known_at,status,control,lines
+P,D-ALL,2026-04-01,2026-05-01,2026-05-04T08:00Z,preliminary,7200,7
+C,D-ALL,2026-04-01,2026-05-01,2026-05-06T10:00Z,certified,7000,8
+R,D-ALL,2026-04-01,2026-05-01,2026-06-09T09:00Z,restated,6900,8

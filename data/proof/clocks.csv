@@ -1,0 +1,6 @@
+case,fast_min,fast_max,access
+range,1,2,11:40
+confirmed,2,2,11:40
+tie,2,3,11:40
+sealed,1,2,11:46
+unknown,1,2,?

@@ -1,0 +1,6 @@
+copy,release,mutation,include_accrual,shown
+Oak,P,none,1,2800
+Pine,C,drop,1,2800
+Elm,C,none,0,2800
+Ash,C,shift,1,3000
+Yew,C,none,1,3000

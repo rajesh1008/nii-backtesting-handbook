@@ -1,0 +1,7 @@
+# Rowan • Investigation 2
+
+All figures GBP thousands, UTC. Original P plans Home 100 Flex zero, challenge Q Home 90 Flex 10. Both allow Savings expense 40. Sealed 30 March 2028 at noon for April. One-month horizon, Rowan R, common terms. Compare signed bank errors and the sum of absolute Home and Flex differences. No complete product score with missing or disputed destination. No promotion from a diagnostic.
+
+RC is the first April certificate, available 3 May 09:00. Three external lines 01 A loan income 90, 02 B loan income 10, 03 D funding −40. Raw signed 60, gross 140. Full April amounts, 30 April as agreed reference only for unchanged products. Complete signed March list RA Home for A and RD Savings for D available 25 March 09:00, effective 1 April through April end. Home requires a housing schedule. Flex requires a separate revolving agreement. D is Savings. Only a released product assignment can enter the comparison. First reconstruct with no later instructions. Retain evidence for B.
+
+Seal your result. Open rules.csv for the changed archive. Reproduce the same March view and run a distinct current classification at 5 May noon. Then replace the extra instruction in a separate copy with Flex received at the identical time. Compare scores and reverse your recommendation if the evidence warrants it. Record what a mistaken date substitution would do. Identify what can actually be signed.

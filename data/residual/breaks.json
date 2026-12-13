@@ -1,0 +1,35 @@
+{
+  "desk": "D-RES",
+  "period": "2031-02",
+  "lock": "2031-01-24T12:00Z",
+  "ambiguous_case": {
+    "residual_gbp": -30000,
+    "floating_book_m": 120,
+    "loan_rate_bp": 600,
+    "hypotheses": ["rate_curve", "booking"]
+  },
+  "six_detectors": {
+    "calendar": {"principal_m": 120, "rate_bp": 600, "feb_days": 28, "mar_days": 31, "basis": 365},
+    "booking": {"principal_m": 18, "rate_bp": 600, "month_days": 31, "late_days": 5},
+    "mapping": {"principal_m": 25, "old_bp": 100, "new_bp": 350},
+    "rate_curve": {"principal_m": 240, "shift_bp": 25},
+    "prepayment": {"principal_m": 30, "old_bp": 800, "cash_bp": 200},
+    "override": {"engine_gbp": 230000, "published_gbp": 245000}
+  },
+  "break_ledger_entries": [
+    {"id": "B01", "bucket": "data", "amount_gbp": -15000, "cause": "booking", "owner": "Close controller", "counterfactual": "Independent principal control total matches servicing tape within £0"},
+    {"id": "B02", "bucket": "model", "amount_gbp": -20000, "cause": "spread_defect", "owner": "Model owner", "counterfactual": "On-time customer C matches contract spread at observed reference"},
+    {"id": "B03", "bucket": "assumptions", "amount_gbp": -21600, "cause": "deposit_decay", "owner": "Behaviour modeller", "counterfactual": "Opening cohort balances match 20% monthly decay path"},
+    {"id": "B04", "bucket": "management_action", "amount_gbp": -80000, "cause": "strategy_deferral", "owner": "Business planning", "counterfactual": "No post-lock ALCO directive S-14 altering drawdown dates"},
+    {"id": "B05", "bucket": "unresolved", "amount_gbp": -30000, "cause": "pending_discrimination", "owner": "Investigation lead", "counterfactual": "Principal control total and fixed-rate cohort check separate booking vs curve"}
+  ],
+  "exam3_boundary": {
+    "principal_m": 100,
+    "step_threshold_m": 100,
+    "base_bp": 400,
+    "step_bp": 500,
+    "feb_leap_days": 29,
+    "paydown_day": 15,
+    "paydown_m": 20
+  }
+}

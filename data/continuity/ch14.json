@@ -1,0 +1,81 @@
+{
+  "p22_lock": "2030-12-18T12:00Z",
+  "causal_cases": [
+    {
+      "id": "customer_delay",
+      "schedule": [2, 3, 3],
+      "credit_ready": "2030-12-28T10:00Z",
+      "customer_request": "2031-01-04T09:00Z",
+      "committee_approved": null,
+      "service_received": null,
+      "diagnosis": "customer_delay",
+      "policy_replay_schedule": [1, 2, 3]
+    },
+    {
+      "id": "strategy_change",
+      "schedule": [2, 3, 3],
+      "credit_ready": "2030-12-28T10:00Z",
+      "customer_request": "2030-12-29T10:00Z",
+      "committee_approved": "2031-01-05T09:00Z",
+      "service_received": "2031-01-05T10:00Z",
+      "diagnosis": "post_issue_strategy_change",
+      "policy_replay_schedule": [1, 2, 3]
+    },
+    {
+      "id": "undelivered_schedule",
+      "schedule": [2, 3, 3],
+      "credit_ready": "2030-12-28T10:00Z",
+      "customer_request": "2030-12-29T10:00Z",
+      "committee_approved": "2030-12-17T16:00Z",
+      "service_received": "2030-12-18T12:05Z",
+      "diagnosis": "pre_lock_authorised_undelivered",
+      "policy_replay_schedule": [2, 3, 3]
+    },
+    {
+      "id": "retrospective_story",
+      "schedule": [2, 3, 3],
+      "credit_ready": "2030-12-28T10:00Z",
+      "customer_request": "2030-12-29T10:00Z",
+      "committee_approved": null,
+      "service_received": "2031-04-02T11:00Z",
+      "diagnosis": "unauthorised_retrospective",
+      "policy_replay_schedule": [1, 2, 3]
+    }
+  ],
+  "fees": {
+    "commitment_bp": 30,
+    "standby_bp": 15,
+    "principal_m": 12
+  },
+  "back_book": {
+    "existing_loans": [
+      {"id": "E1", "principal_m": 12, "rate_bp": 500, "funding_bp": 200, "active_months": [1]},
+      {"id": "E2", "principal_m": 12, "rate_bp": 500, "funding_bp": 200, "active_months": [1, 2]}
+    ]
+  },
+  "group_crossborder": {
+    "domestic_p22": {"planned": [1, 2, 3], "delivered": [2, 3, 3], "curve": [400, 400, 400], "observed": [400, 500, 600], "spread": 200, "funding": 200, "principal_m": 12},
+    "overseas_alder": {"planned": [1, 2], "delivered": [2, 3], "curve": [300, 300, 300], "observed": [300, 350, 400], "spread": 200, "funding": 150, "principal_m_crowns": 24, "fx_plan_pence": [50, 50, 50], "fx_actual_pence": [50, 55, 60]}
+  },
+  "specialist_tranches": {
+    "tranche_m": 16,
+    "planned_starts": [1, 2, 3],
+    "delivered_starts": [1, 3, 3],
+    "loan_bp": 750,
+    "locked_funding_bp": 300,
+    "cash_bp": 200
+  },
+  "moor_transfer": {
+    "lock": "2031-03-20T12:00Z",
+    "principal_m": 10,
+    "planned": [1, 1, 2, 3],
+    "delivered": [1, 2, 3, 3],
+    "curve": [400, 400, 400],
+    "observed": [400, 450, 500],
+    "spread": 250,
+    "concessions": {"B": -50},
+    "funding_base_bp": 220,
+    "funding_cap_m": 30,
+    "funding_overflow_bp": 340
+  }
+}

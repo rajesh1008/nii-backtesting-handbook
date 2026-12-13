@@ -1,0 +1,10 @@
+id,office,other,code,ref,gbp000
+01,P,Buyer,I,L,50
+02,P,Saver,E,D,-10
+03,P,H,F,X,-6
+04,P,S,F,Y,-3
+05,P,Buyer,V,B,4
+06,P,Buyer,C,L,-2
+07,H,P,F,X,6
+08,H,Saver,E,G,-1
+09,S,P,F,Y,3

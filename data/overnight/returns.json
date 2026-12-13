@@ -1,0 +1,4 @@
+{
+ "Larch":{"rates":{"Call":0,"Notice":300,"Line":600},"home":["Call","Notice"],"controls":[[120,1800000],[120,3000000]],"rows":[[["Call",60,0],["Notice",60,300],["Line",0,600]],[["Call",40,0],["Notice",60,300],["Line",20,600]]]},
+ "Otter":{"rates":{"Current":0,"Term":200,"Market":500},"home":["Current","Term"],"controls":[[200,3800000],[300,4700000]],"rows":[[["Current",70,0],["Term",90,200],["Market",40,500]],[["Current",140,0],["Term",110,200],["Market",50,500]]]}
+}

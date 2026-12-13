@@ -1,0 +1,17 @@
+# Historical investigation · synthetic evidence only
+
+All times UTC in 2026, business amounts GBP thousands, rates integer annual basis points. Timestamps are exact to the minute for the lab, with completed events at a stated minute included. Do not infer sequencing from tied timestamps in any other system.
+
+## North Quay NX2 • supplied after Chapter 1
+
+Assume policy NX2 effective 1 August, authentic controller copy. For Q1, September, planning population sealed at 11:50 on 28 August. Input eligibility requires receipt, validation and incorporation into the planning store by that instant, in order. A valid reduction of at least 400 that is validated by 11:58 inclusive and absent from the frozen file requires the lead to stop approval and obtain a fresh run. Later validations require an exception recorded for the next review, without altering the frozen file. At noon the historical approval log contains Q1 on the old file, no stop or rerun. Complete log assumed. A cleanly computed result can still be a process breach.
+
+The original and altered notice histories are separate worlds. In each, compare the consumer's input digest in receipts.json to the two possible files. The consumer receipt records a completed read of bytes supplied to the summation routine. Exercise assumes its provenance. It does not establish how a real person behaved. A claimant says the file named corrected.csv must be the one used because it matches the outcome. Test the claim. Use lender.csv and QN1 for the realised result.
+
+## D • DA1, April forecast F01
+
+Archive retrieved for this later investigation, distinct from the limited evidence in Chapter 1. On 30 March select only approved plan A1 for D / ALL, Treasury's signed gross forecast mapping M1. April is [1 April, 1 May), fixed 30/360 fraction for this teaching model. No compounding, discounting, credit losses or taxes. All positions on the listed schedule run for the full month. Existing indexed loan pool L uses the 30 March planning mark plus 125 bp. A planned draw B has a fixed rate. Its balance is an assumption, not booked exposure. H is an agreed hedge income amount with no notional required by this calculation. F is fixed funding. Explicit zero amounts are allowed. Blank monetary inputs are unavailable. A dot in the position schedule means structurally inapplicable, never zero.
+
+Registry DA1 expects exactly L, B, H and F. Freeze at 11:45 inclusive, engine reads 11:46, lead approves at 12:00. For original input selection use only records available by freeze. Rates require the specified observation day, currency and series. Select the most recently available eligible version, rejecting same-minute ambiguity. Later rate revisions belong to separately labelled diagnostics. There is no automatic stop rule for rate revisions under DA1. Position and plan availability is the later of controller authorisation and desk receipt. The rate feed's availability is the later of release and desk receipt. Earlier cut queries are exercises, not alternative historical forecasts. Working schedule and separately frozen engine payload are intentionally redundant. Prove that reconstruction matches the latter, then compare with data/forecast.csv. F01's consumer log is a teaching fixture and cannot certify an external run.
+
+A later note says the corrected rate was known on 30 March. Determine precisely which claim that day-level statement supports. A lender's contract rate or a public benchmark is not a substitute for D's own dated planning mark.

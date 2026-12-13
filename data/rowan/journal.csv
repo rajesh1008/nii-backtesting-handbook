@@ -1,0 +1,4 @@
+line,entity,account,earned,role,amount
+01,R,A,2028-04-30,income,90
+02,R,B,2028-04-30,income,10
+03,R,D,2028-04-30,cost,-40

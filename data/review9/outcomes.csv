@@ -1,0 +1,13 @@
+study,target,state,issued,actual
+one,2026-03,restated,2026-05-01T12:00Z,10
+one,2026-01,first,2026-02-02T12:00Z,10
+one,2026-02,first,2026-03-02T12:00Z,12
+one,2026-03,first,2026-04-02T12:00Z,9
+one,2026-01,restated,2026-03-01T12:00Z,11
+one,2026-02,restated,2026-04-01T12:00Z,13
+two,2026-01,first,2026-02-02T12:00Z,7
+two,2026-02,first,2026-03-02T12:00Z,9
+two,2026-03,first,2026-04-02T12:00Z,10
+two,2026-01,restated,2026-03-01T12:00Z,6
+two,2026-02,restated,2026-04-01T12:00Z,8
+two,2026-03,restated,2026-05-01T12:00Z,9

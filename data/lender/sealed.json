@@ -1,0 +1,5 @@
+{
+ "engine":{"time":"11:32","map":"M7","mark":["M1",400],"plan":["V2",30000],"draws":[["P",120000],["Q",120000]],"funding":["U",180000,400],"income":1350,"cost":600},
+ "signed":{"id":"L7","time":"11:40","chair":"committee chair","applied":"11:36","supplements":["S"],"income":1350,"cost":650},
+ "actual":{"id":"J7","certified":"2026-08-04T09:00Z","income":1380,"cost":620}
+}
